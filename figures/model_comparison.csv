@@ -1,0 +1,8 @@
+Model,ROC-AUC,PR-AUC,Recall,Precision,F1,Accuracy
+Random Forest,0.778,0.56,0.608,0.482,0.538,0.769
+Gradient Boosting,0.778,0.559,0.633,0.46,0.533,0.754
+Decision Tree,0.762,0.534,0.639,0.43,0.514,0.733
+LogReg (no weights),0.755,0.518,0.305,0.664,0.418,0.812
+LogReg (class weights),0.757,0.514,0.612,0.445,0.515,0.745
+Logistic Regression,0.754,0.514,0.62,0.438,0.514,0.74
+Always 'no default',0.5,0.221,0.0,0.0,0.0,0.779
