@@ -1,0 +1,7 @@
+Cost ratio,Threshold,Recall,Precision,Missed defaults,False alarms,Total cost
+3:1,default (0.50),0.633,0.46,486,988,2446
+3:1,cost-optimal (0.53),0.606,0.485,523,854,2423
+5:1,default (0.50),0.633,0.46,486,988,3418
+5:1,cost-optimal (0.38),0.781,0.349,291,1927,3382
+10:1,default (0.50),0.633,0.46,486,988,5848
+10:1,cost-optimal (0.23),0.941,0.27,78,3375,4155
